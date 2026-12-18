@@ -11,7 +11,7 @@ export const profile = {
   email: 'obasyemeka@gmail.com',
   github: 'https://github.com/Chumexxx',
   // Paste your LinkedIn profile URL here; the link is hidden while this is empty.
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/chukwuemekaobasi/',
   cv: '/Chukwuemeka-Obasi-CV.pdf',
   portrait: '/portrait.png',
 }
