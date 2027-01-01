@@ -131,7 +131,7 @@ export const experience = [
       'A two-sided marketplace connecting clients with skilled tradespeople: Node.js/TypeScript backend, React web app and two React Native mobile apps.',
     points: [
       'Oversee technical architecture and compliance-related processes, contributing to policies on user verification, payment eligibility, access controls and data handling.',
-      'Designed multi-provider payment and payout infrastructure (Paystack, OlivePay) with automatic failover and admin workflows for disputes and refunds.',
+      'Designed multi-provider payment and payout infrastructure (Paystack, Flutterwave, OlivePay) with automatic failover and admin workflows for disputes and refunds.',
       'Found and remediated a KYC vulnerability; introduced verified-status access controls, regression tests and security-review procedures.',
       'Architected the audit-logging system: severity classification, credential sanitisation, searchable/exportable records, admin reporting.',
       'Built “Laura”, a RAG-powered assistant that reduced support tickets by 70%.',
@@ -148,7 +148,7 @@ export const experience = [
     summary: 'AI-powered semantic search and content intelligence.',
     points: [
       'Built a backend using language models, embedding services and vector search.',
-      'Implemented document-processing and content-retrieval functionality.',
+      'Implemented image- and document-processing and content-retrieval functionality.',
       'Worked on AI integrations and data-processing workflows — first-hand exposure to the technical realities behind AI-enabled services.',
     ],
     link: 'https://drive.google.com/file/d/1nzldRpJ7kNsouZYYQzSrdtWmpkf-2xWp/view?usp=drive_link',
@@ -325,11 +325,11 @@ export const civic = [
 export const skills = [
   {
     group: 'Law & Regulation',
-    items: ['Legal research', 'Case analysis', 'Legal drafting', 'Advocacy', 'Law of evidence', 'Data protection research', 'Cybersecurity incident law'],
+    items: ['Legal research', 'Case analysis', 'Legal drafting', 'Advocacy', 'Law of evidence', 'Data protection', 'Cybersecurity incident law'],
   },
   {
     group: 'Engineering',
-    items: ['TypeScript', 'JavaScript', 'Node.js / Express', 'React & React Native', 'ASP.NET Core / C#', 'Python', 'PostgreSQL · MySQL · MongoDB', 'REST API design'],
+    items: ['TypeScript', 'JavaScript', 'Node.js / Express', 'React & React Native', 'ASP.NET Core / C#', 'Database design', 'PostgreSQL · MySQL · MongoDB', 'REST API design'],
   },
   {
     group: 'Security & Governance',
