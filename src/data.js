@@ -5,8 +5,8 @@ export const profile = {
   name: 'Chukwuemeka Obasi',
   firstName: 'Chukwuemeka',
   lastName: 'Obasi',
-  roles: ['Lawyer', 'Software Engineer', 'Digital Governance'],
-  credentials: 'LL.B · B.L.',
+  roles: ['Law Graduate', 'Software Engineer', 'Digital Governance'],
+  credentials: 'LL.B',
   location: 'Lagos, Nigeria',
   email: 'obasyemeka@gmail.com',
   github: 'https://github.com/Chumexxx',
@@ -125,7 +125,7 @@ export const experience = [
     kind: 'engineering',
     role: 'Founding Engineer',
     org: 'FixPro',
-    place: 'Abuja, Nigeria',
+    place: 'Abuja, Nigeria (remote)',
     period: 'Jul 2026 — Present',
     summary:
       'A two-sided marketplace connecting clients with skilled tradespeople: Node.js/TypeScript backend, React web app and two React Native mobile apps.',
@@ -134,6 +134,7 @@ export const experience = [
       'Designed multi-provider payment and payout infrastructure (Paystack, Flutterwave, OlivePay) with automatic failover and admin workflows for disputes and refunds.',
       'Found and remediated a KYC vulnerability; introduced verified-status access controls, regression tests and security-review procedures.',
       'Architected the audit-logging system: severity classification, credential sanitisation, searchable/exportable records, admin reporting.',
+      'Applied Nigeria Data Protection Act 2023 requirements: lawful basis, consent, user information, data subject rights, security and breaches.',
       'Built “Laura”, a RAG-powered assistant that reduced support tickets by 70%.',
       'Lead access-control and verification initiatives balancing user protection, fraud prevention and data-protection considerations.',
     ],
@@ -143,7 +144,7 @@ export const experience = [
     kind: 'engineering',
     role: 'Backend Engineer',
     org: 'Stashbase',
-    place: 'Berlin, Germany',
+    place: 'Berlin, Germany (remote)',
     period: 'Feb 2026 — Apr 2026',
     summary: 'AI-powered semantic search and content intelligence.',
     points: [
@@ -157,7 +158,7 @@ export const experience = [
     kind: 'engineering',
     role: 'Backend Engineer',
     org: 'P+ Measurement Services',
-    place: 'Lagos, Nigeria',
+    place: 'Lagos, Nigeria (remote)',
     period: 'Jul 2025 — Jun 2026',
     summary: 'Analytics platform for measurement data.',
     points: [
@@ -172,7 +173,7 @@ export const experience = [
     kind: 'engineering',
     role: '.NET / C# Backend Engineer',
     org: 'Fliq Tech',
-    place: 'England, United Kingdom',
+    place: 'England, United Kingdom (remote)',
     period: 'Jan 2025 — Jul 2025',
     summary: 'Backend services for a mobile application.',
     points: [
@@ -223,7 +224,7 @@ export const experience = [
   },
   {
     kind: 'law',
-    role: 'Legal Intern',
+    role: 'Legal Intern (virtual)',
     org: 'Omaplex Law Firm',
     place: 'Abuja, Nigeria',
     period: 'Aug 2022 — Sep 2022',
@@ -236,14 +237,14 @@ export const experience = [
   },
   {
     kind: 'law',
-    role: 'Cyber Security Legal Intern',
+    role: 'Participant, Cybersecurity Virtual Programme',
     org: 'Clifford Chance LLP',
-    place: 'London, United Kingdom',
+    place: 'Virtual',
     period: 'Aug 2021 — Sep 2021',
     summary: 'Cybersecurity law, data protection and incident response.',
     points: [
       'Researched cybersecurity law, data protection regulation and incident-related obligations.',
-      'Examined breaches and their legal, regulatory and organisational implications for clients.',
+      'Examined breaches and their legal, regulatory and organisational implications.',
       'Researched incident-response measures: breach assessment, risk mitigation and regulatory considerations.',
     ],
   },
@@ -251,13 +252,13 @@ export const experience = [
 
 export const education = [
   {
-    title: 'Barrister at Law (B.L.)',
+    title: 'Nigerian Bar training (B.L.)',
     org: 'Nigerian Law School',
     place: 'Enugu, Nigeria',
     period: 'Mar 2026 — Nov 2026',
-    eqf: 'EQF level 7',
+    eqf: 'Result awaited',
     detail:
-      'Property Law Practice, Corporate Law Practice, Civil Litigation, Criminal Litigation, Professional Ethics and Skills.',
+      'Programme completed; not yet called to the Bar. Property Law Practice, Corporate Law Practice, Civil Litigation, Criminal Litigation, Professional Ethics and Skills.',
   },
   {
     title: 'Bachelor of Laws (LL.B)',
@@ -265,13 +266,13 @@ export const education = [
     place: 'Umuahia, Nigeria',
     period: 'Sep 2018 — Sep 2023',
     eqf: 'EQF level 6',
-    grade: 'CGPA 3.46 / 5.0',
+    grade: 'Second Class Honours (Lower Division) · CGPA 3.46 / 5.00 · Fourth year 3.69, final year 3.71 · Dissertation: A',
     detail:
-      'Contract, Constitutional, Criminal, Property and Company Law; Equity and Trusts; Law of Evidence; Legal Research & Methodology.',
+      'Human Rights Law, Conflict of Laws, Constitutional Law, Theories of International Relations, Introduction to Computer Science for Legal Studies, Application of Computer to Legal Studies.',
     thesis:
       'The Reliability of the Applicability of Circumstantial Evidence in Criminal Proceedings in Nigeria: An Appraisal',
     thesisLink: 'https://esmat.ned.gov.ng/ai/esmat/verify-ndn.php?ndn=NDN-PRJ-4754563131788525363',
-    note: 'Full undergraduate scholarship — Alex Otti Foundation',
+    note: 'Full undergraduate scholarship, backdated to first year — Alex Otti Foundation',
   },
 ]
 
@@ -290,13 +291,13 @@ export const honours = [
   {
     year: '2021',
     title: 'Alex Otti Foundation Scholar',
-    org: 'Full scholarship, first to final year',
+    org: 'Full LL.B scholarship, awarded in 2021 and backdated to first year',
     link: 'https://drive.google.com/file/d/1E7rk0U7uRNEL4dm62D_XtPP0C71NYM6H/view?usp=drive_link',
   },
   {
     year: '2020',
-    title: 'Best Graduating Student — Bar Council Examination (94%)',
-    org: 'Abia State University Bar Council',
+    title: 'Best Graduating Student — student-run Bar Council Examination (94%)',
+    org: 'Faculty of Law, Abia State University; not the national Bar examination',
   },
 ]
 

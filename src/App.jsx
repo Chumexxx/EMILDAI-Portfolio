@@ -174,7 +174,7 @@ function Hero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.2 }}
           >
-            <span className="dot" /> {profile.credentials} — Lawyer & Software Engineer — {profile.location}
+            <span className="dot" /> {profile.credentials} — Law Graduate & Software Engineer — {profile.location}
           </motion.p>
           <h1 className="hero-name">
             {[profile.firstName, profile.lastName].map((w, i) => (
@@ -226,16 +226,20 @@ function Hero() {
           </div>
           <dl className="hero-facts">
             <div>
+              <dt>Full name</dt>
+              <dd>Obasi Chukwuemeka Ude</dd>
+            </div>
+            <div>
               <dt>Currently</dt>
               <dd>Founding Engineer, FixPro</dd>
             </div>
             <div>
               <dt>Bar training</dt>
-              <dd>Nigerian Law School, B.L. (2026)</dd>
+              <dd>Nigerian Law School, completed 2026 (result awaited)</dd>
             </div>
             <div>
               <dt>Worked with teams in</dt>
-              <dd>Lagos · Abuja · Berlin · England · London</dd>
+              <dd>Lagos · Abuja · Berlin · England</dd>
             </div>
             <div>
               <dt>Seeking</dt>
@@ -315,7 +319,7 @@ function Preamble() {
       <div className="preamble-grid">
         <Reveal className="preamble-text">
           <p className="dropcap">
-            I trained as a lawyer and work as a software engineer. For the past two years I have been
+            I trained in law and work as a software engineer. For the past two years I have been
             building the parts of digital platforms that regulation cares about most: identity
             verification, payments, access control, audit trails and AI assistants that talk to real
             users.
@@ -327,8 +331,8 @@ function Preamble() {
           </p>
           <p>
             I am applying to deepen this interdisciplinary expertise through postgraduate study in
-            global digital regulation, bringing the perspective of someone who has written both the
-            policy and the code that enforces it.
+            global digital regulation, bringing the perspective of someone who has contributed to
+            platform policy and written the code that enforces it.
           </p>
         </Reveal>
         <div className="interests">
@@ -459,8 +463,8 @@ function Record() {
   return (
     <section className="section" id="record">
       <SectionHead number="III" kicker="Professional record" title={<>A record in <em>both</em> chambers.</>}>
-        Engineering roles across Nigeria, Germany and the United Kingdom, alongside legal training at
-        firms in Lagos, Abuja and London.
+        Engineering roles across Nigeria, Germany and the United Kingdom, alongside a
+        litigation internship in Lagos and virtual legal programmes with Omaplex and Clifford Chance.
       </SectionHead>
 
       <Reveal className="filters">
@@ -667,7 +671,7 @@ function Contact() {
             </a>
           )}
           <a href={profile.cv} target="_blank" rel="noreferrer">
-            Europass CV <Arrow />
+            CV <Arrow />
           </a>
         </Reveal>
         <div className="colophon">
