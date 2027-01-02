@@ -1,6 +1,6 @@
 # EMILDAI-Portfolio
 
-Personal portfolio of **Chukwuemeka Obasi**, lawyer (LL.B, B.L.) and software engineer, built for the Erasmus Mundus EMILDAI application.
+Personal portfolio of **Chukwuemeka Obasi**, law graduate (LL.B) and software engineer, built for the Erasmus Mundus EMILDAI application.
 
 Built with React + Vite + Framer Motion.
 
